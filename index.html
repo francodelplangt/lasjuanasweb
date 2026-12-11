@@ -138,6 +138,9 @@
   .cv-cuerpo p.perfil{margin-bottom:10px}
   .cv-cuerpo p.lema{font-size:1rem;color:var(--magenta-osc);margin-bottom:8px}
   .cv-cuerpo p.titulos-cv{font-style:normal;font-family:var(--titulos);font-weight:600;font-size:.84rem;line-height:1.5;margin-bottom:4px}
+  .cv-gal{display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;margin-top:4px}
+  .cv-gal figure{margin:0}
+  .cv-gal figcaption{font-size:.8rem;line-height:1.4;color:var(--gris);margin-top:6px}
   .cv-cuerpo p.cierre{font-weight:700;color:var(--magenta-osc);margin-top:14px}
   @media (max-width:640px){.cv-modal{padding:0;align-items:flex-end}.cv-caja{max-height:90vh;border-radius:16px 16px 0 0}.cv-cab{padding:20px}.cv-cuerpo{padding:18px 20px 26px}}
 
@@ -246,7 +249,7 @@
   @media (max-width:760px){.notas{grid-template-columns:1fr}.prensa{padding:80px 0 90px}.destacada{padding-left:44px}.car-pista .ft{width:80vw;height:60vw;max-height:300px}.car-pista .ft img{width:100%;height:100%;object-fit:cover;object-position:center 30%}.car-flechas{display:none}.destacada::before{font-size:4.6rem;top:-.08em;left:-2px}.visor .visor-nav{top:auto;bottom:18px;transform:none}}
   @media (prefers-reduced-motion:reduce){.car-pista{scroll-behavior:auto}.js-anim .rv{opacity:1;transform:none;transition:none}.portada h1,.portada .btn{animation:none}}
   /* Visor */
-  .visor{position:fixed;inset:0;background:rgba(40,8,25,.94);display:none;align-items:center;justify-content:center;flex-direction:column;z-index:50;padding:24px}
+  .visor{position:fixed;inset:0;background:rgba(40,8,25,.94);display:none;align-items:center;justify-content:center;flex-direction:column;z-index:70;padding:24px}
   .visor.abierto{display:flex}
   .visor img{max-width:100%;max-height:82vh;border-radius:6px}
   .visor p{color:#fff;margin-top:14px;text-align:center}
@@ -386,6 +389,89 @@
             <button class="ver-cv" type="button">Ver CV completo</button>
             <div class="cv-full" hidden>
               <ul><li>Periodista</li><li>Maestría en Políticas Sociales</li><li>Especialista en Estudios de Género</li><li>Diputada provincial (MC)</li><li>Ocupó diversos cargos públicos en varias gestiones gubernamentales</li></ul>
+            </div>
+          </div>
+        </article>
+        <article class="persona">
+          <img src="img/nora-01.jpg" alt="Nora del Valle Giménez">
+          <div class="datos">
+            <h3>Nora del Valle Giménez</h3>
+            <span class="rol">Vicepresidenta de la Agrupación Las Juanas</span>
+            <ul>
+              <li>Senadora Nacional por la Provincia de Salta</li>
+              <li>Ministra de Trabajo y Previsión Social en Salta</li>
+              <li>Primera mujer presidenta del Consejo Deliberante de Salta Capital</li>
+            </ul>
+            <button class="ver-cv" type="button">Ver CV completo</button>
+            <div class="cv-full" hidden>
+              <h4>Su historia</h4>
+              <p class="perfil">Quiero contarles sobre Nora del Valle Giménez (Seguramente para muchas personas esta historia sea conocida), mujer de grandes convicciones, santiagueña de nacimiento, salteña por elección y desde el 2019 hasta el 2025 Senadora Nacional.</p>
+              <p class="perfil">Quiero con esta publicación honrar su camino, un camino que abrió para muchas otras mujeres.</p>
+              <p class="perfil">Nora, nació en Santiago del Estero el 18 de julio de 1957. Vivió allí junto a sus padres María Ester, Miguel y sus hermanas. Ella es la segunda de cuatro mujeres.</p>
+              <p class="perfil">En su juventud era miembro de la unión de estudiantes secundarios de Santiago del Estero estaba vinculada con la Juventud Peronista.</p>
+              <p class="perfil">Se mudó al Chaco después de las persecuciones políticas.</p>
+              <p class="perfil">En el año 1976 fue secuestrada a los 18 años, por la dictadura militar, con su hijo Alberto de 8 meses. Su hijo fue entregado a su abuela. Nora estuvo presa hasta el año 83.</p>
+              <p class="perfil">Fue trasladada a la cárcel de devoto en BsAs, después la trasladan al penal de Ezeiza</p>
+              <p class="perfil">Su marido Carlos Valladares abogado de un gremio de trabajadores azucareros estaba exiliado en Perú.</p>
+              <p class="perfil">Fue condenada a 25 años de prisión por subversión y asociación ilícita por un Concejo de Guerra, una especie de juicio sumario que hacían los militares en el que los acusados estaban con los ojos vendados y no tenían derecho a defensa. Recuperó la libertad el 28 de diciembre de 1983 tras el regreso de la Democracia.</p>
+              <p class="perfil">Cuando salió de la cárcel, su marido había muerte en el exilio, sus compañeros de militancia estaban desaparecidos y su hijo tenía 8 años.</p>
+              <p class="perfil">En el año 1982 conoce a su compañero Rafael Morales Miy, un salteño que estaba entre los presos políticos en el penal de Rawson. En 1985 se casan y se radican en la provincia de Salta donde tiene 4 hijos más.</p>
+              <p class="perfil">Entre los torturadores de Nora Giménez estuvo Musa Azar, ex jefe de inteligencia de la Policía de Santiago del Estero que actualmente está condenado por delitos de lesa humanidad y por el homicidio de dos mujeres ocurrido en el año 2023 conocido como el crimen de la Dársena.</p>
+              <p class="perfil">“Me aplicaba la picana a cara descubierta, me decía que yo nunca iba a salir en libertad para contar” después, “lo reconocí en los medios de comunicación”.</p>
+              <p class="perfil">Hasta ahora no se sabe cómo se salvó de ser ejecutada o desaparecer como muchos de sus compañeros. De acuerdo con lo que se pudo reconstruir iba a ser asesinada junto a otros integrantes en la denominada masacre Margarita Belén, pero aparentemente se salvó por una contingencia climática, el avión no pudo despegar del Palomar. El 10 de diciembre de 1976 en la cárcel de Devoto (Buenos Aires) le dijeron que iba a ser trasladada al Chaco junto a su compañera Elsa Quiróz, pero finalmente no se concretó porque la niebla impedía los vuelos, luego entendieron que iban a ser víctimas del operativo en el que fusilaron a 22 presos políticos en la localidad de Margarita Belén el día 12 de diciembre.</p>
+              <p class="perfil">Después de recuperar su libertad y recomenzar su vida en Salta, empezó en la Universidad la carrera de Letra y recuperó su participación política.</p>
+              <p class="perfil">En 1999 fue concejala por 3 períodos y luego la primera mujer presidenta del Consejo Deliberante de Salta Capital. En 2005 fue DIPUTADA Provincial, en 2007 fue Ministra de Trabajo y Previsión Social en Salta, en el 2012fue designada titular de RENATEA (Registro Nacional de Trabajadores y Empleados Agrarios</p>
+              <p class="perfil">El 10 de diciembre de 2018 fue elegida Senadora Nacional, por el Frente de Todos. Presidió la Comisión de Economías Regionales, Economía Social Micro y Mediana Empresa del Senado de la Nación Argentina.</p>
+              <p class="perfil">En enero del 2026 tomando un cafecito enfrente de la plaza 9 de julio en Salta le pregunté cómo había aguantado todo aquello, ella me dijo” vi compañeros y compañeras de enormes convicciones ideológicas quebrarse en el encierro”; “me apoyé en mi fe y la fortaleza espiritual para llegar hasta ahora”.” La democracia me devolvió en parte lo que la dictadura me quitó”.</p>
+              <h4>Labor Parlamentaria 2020-2025</h4>
+              <ul><li>Proyectos de Ley: 97</li><li>Proyectos de Declaración: 575</li><li>Proyectos de Resolución: 10</li><li>Proyectos de Comunicación: 138</li><li>Trabajo Parlamentario 2020 – 2025: 820 proyectos presentados</li></ul>
+              <p class="perfil">Estos últimos 5 años desde el Senado he puesto lo mejor de mi esfuerzo para sumar ese granito de arena que las mujeres sabemos aportar para concretar una sociedad de iguales entre hombres, mujeres y diversidades.</p>
+              <h4>Principales Proyectos</h4>
+              <ul>
+                <li>Ley Octorina Kajianteya Zamora Niyat. Modifica el Código Penal para castigar y prevenir el chineo (violación en banda a mujeres indígenas).</li>
+                <li>Protocolo de acción en los partidos políticos en situaciones de violencia de género.</li>
+                <li>Equidad de género en la composición de la Corte Suprema de Justicia de la Nacion.</li>
+                <li>Instituir el día 30 de marzo como día Nacional de la Mujer Tabacalera.</li>
+                <li>Promover la participación plena de la mujer en la industria minera. Eliminación del Impuesto Rosa.</li>
+                <li>Declara heroína Nacional a doña María Gertrudis Medeiros de Fernández Cornejo.</li>
+                <li>Instituir el 1° de Octubre como día Nacional de la Lucha contra la trata de personas.</li>
+                <li>Creación en la Justicia Federal de Secretarías Especiales de Trata de Personas.</li>
+                <li>Creación de Comisión permanente de los Pueblos Indígenas en el Senado.</li>
+                <li>Prórroga de la Emergencia Territorial Indígena (Ley 26160) para evitar los desalojos y avanzar con los relevamientos.</li>
+                <li>Otorga jerarquía constitucional al convenio 169 de la Organización Internacional del Trabajo sobre pueblos indígenas y tribales adoptado por la OIT.</li>
+                <li>Fomento de la protección y el uso sostenible de la planta nativa de “ chaguar”.</li>
+                <li>Declarar a Salta “Capital del Patrimonio Lingüístico y Cultural de los Pueblos Originarios del Norte Grande.</li>
+                <li>Eliminación de la renovación del Certificado Único de Discapacidad en personas con discapacidades permanentes.</li>
+                <li>Garantizar de quienes tienen una pensión no contributiva por invalidez puedan casarse con otro beneficiario sin tener que renunciar al beneficio.</li>
+                <li>Creación de los observatorios regionales PyMES.</li>
+                <li>Creación del programa “Intercosecha” (Apoyo económico a trabajadores golondrinas entre cosecha y cosecha) para favorecer el arraigo.</li>
+                <li>Declara de interés la producción de cigarros puros artesanales elaborado por mujeres en el área de las provincias tabacaleras argentinas.</li>
+                <li>Apoyo a la producción orgánica convirtiéndola en la Ley 27734</li>
+                <li>Ampliación de la Seguridad Social de los trabajadores/ trabajadoras rurales temporarios, permanentes y discontinuos.</li>
+                <li>Modificación de la Ley de Cooperativas para incorporar la paridad de género en las comisione directivas.</li>
+                <li>Promoción del turismo comunitario.</li>
+                <li>Prórroga del decreto 514 de compatibilidad de planes sociales con el empleo rural temporario registrado.</li>
+                <li>Capacitación Integral contra la discriminación.</li>
+                <li>Programa chip estudiantil para acceso a internet móvil gratuito para estudiantes.</li>
+                <li>Incorpora el régimen de penalización por Negacionismo en los crímenes de Lesa Humanidad.</li>
+                <li>Instituye el 8 de septiembre como día Nacional del testigo en causa de Lesa Humanidad en memoria a Julio López.</li>
+                <li>Declaración de emergencia vial para Salta.</li>
+                <li>Establecer un régimen especial de jubilación para el personal de salud de la zona de frontera.</li>
+                <li>Plan de reordenamiento para ferrocarriles en la Región NOA.</li>
+                <li>Reparación de la Catedral Basílica de Salta, monumento histórico nacional.</li>
+              </ul>
+              <h4>Fotos</h4>
+              <div class="cv-gal">
+                <figure><button class="ft" type="button" data-cap="Nora del Valle Giménez: Senadora Nacional por la Provincia de Salta."><img src="img/nora-01.jpg" alt="Nora del Valle Giménez: Senadora Nacional por la Provincia de Salta." loading="lazy"></button><figcaption>Nora del Valle Giménez: Senadora Nacional por la Provincia de Salta.</figcaption></figure>
+                <figure><button class="ft" type="button" data-cap="Jura como Senadora Nacional junto a mis hijos."><img src="img/nora-02.jpg" alt="Jura como Senadora Nacional junto a mis hijos." loading="lazy"></button><figcaption>Jura como Senadora Nacional junto a mis hijos.</figcaption></figure>
+                <figure><button class="ft" type="button" data-cap="Haciendo uso de la palabra. “La Patria no se vende”."><img src="img/nora-03.jpg" alt="Haciendo uso de la palabra. “La Patria no se vende”." loading="lazy"></button><figcaption>Haciendo uso de la palabra. “La Patria no se vende”.</figcaption></figure>
+                <figure><button class="ft" type="button" data-cap="Como Presidenta de la Comisión de Economías Regionales."><img src="img/nora-04.jpg" alt="Como Presidenta de la Comisión de Economías Regionales." loading="lazy"></button><figcaption>Como Presidenta de la Comisión de Economías Regionales.</figcaption></figure>
+                <figure><button class="ft" type="button" data-cap="Reunida con mujeres emprendedoras PyMES."><img src="img/nora-05.jpg" alt="Reunida con mujeres emprendedoras PyMES." loading="lazy"></button><figcaption>Reunida con mujeres emprendedoras PyMES.</figcaption></figure>
+                <figure><button class="ft" type="button" data-cap="Reconocimiento a Estela de Carlotto por la lucha en la recuperación de nietxs."><img src="img/nora-06.jpg" alt="Reconocimiento a Estela de Carlotto por la lucha en la recuperación de nietxs." loading="lazy"></button><figcaption>Reconocimiento a Estela de Carlotto por la lucha en la recuperación de nietxs.</figcaption></figure>
+                <figure><button class="ft" type="button" data-cap="Intercambio con Pymes de Italia."><img src="img/nora-07.jpg" alt="Intercambio con Pymes de Italia." loading="lazy"></button><figcaption>Intercambio con Pymes de Italia.</figcaption></figure>
+                <figure><button class="ft" type="button" data-cap="Con el presidente de la Cámara de producción de Salta, en defensa de las Economías Regionales."><img src="img/nora-08.jpg" alt="Con el presidente de la Cámara de producción de Salta, en defensa de las Economías Regionales." loading="lazy"></button><figcaption>Con el presidente de la Cámara de producción de Salta, en defensa de las Economías Regionales.</figcaption></figure>
+                <figure><button class="ft" type="button" data-cap="Mesa de Parlamentarios para la defensa de Derechos Humanos."><img src="img/nora-09.jpg" alt="Mesa de Parlamentarios para la defensa de Derechos Humanos." loading="lazy"></button><figcaption>Mesa de Parlamentarios para la defensa de Derechos Humanos.</figcaption></figure>
+              </div>
             </div>
           </div>
         </article>
@@ -904,12 +990,14 @@
     cvm.querySelector('.cv-cuerpo').innerHTML=p.querySelector('.cv-full').innerHTML;cvm.querySelector('.cv-cuerpo').scrollTop=0;
     cvm.classList.add('abierto');document.body.style.overflow='hidden';cvm.querySelector('.cv-cerrar').focus()}));
   cvm.addEventListener('click',e=>{if(e.target===cvm||e.target.closest('.cv-cerrar'))cerrarCv()});
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&cvm.classList.contains('abierto'))cerrarCv()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&cvm.classList.contains('abierto')&&!v.classList.contains('abierto'))cerrarCv()});
+  cvm.addEventListener('click',e=>{const b=e.target.closest('.cv-gal .ft');if(!b)return;vLista=[...b.closest('.cv-gal').querySelectorAll('.ft')];vI=vLista.indexOf(b);vOrigen=b;
+    vMostrar();v.classList.add('abierto');v.querySelector('.visor-cerrar').focus()});
   const v=document.getElementById('visor'),vImg=v.querySelector('img'),vCap=v.querySelector('p'),vCont=v.querySelector('.visor-cont');
   let vLista=[],vI=0,vOrigen=null;
   const vMostrar=()=>{const b=vLista[vI],i=b.querySelector('img');vImg.src=i.src;vImg.alt=i.alt;vCap.textContent=b.dataset.cap;
     const varias=vLista.length>1;vCont.textContent=varias?(vI+1)+' de '+vLista.length:'';v.querySelectorAll('.visor-nav').forEach(n=>n.hidden=!varias)};
-  const vCerrar=()=>{v.classList.remove('abierto');document.body.style.overflow='';if(vOrigen)vOrigen.focus()};
+  const vCerrar=()=>{v.classList.remove('abierto');document.body.style.overflow=cvm.classList.contains('abierto')?'hidden':'';if(vOrigen)vOrigen.focus()};
   const vMover=d=>{vI=(vI+d+vLista.length)%vLista.length;vMostrar()};
   document.querySelectorAll('.ft').forEach(b=>b.addEventListener('click',()=>{const g=b.closest('.car-pista,.fotos');vLista=[...g.querySelectorAll('.ft')];vI=vLista.indexOf(b);vOrigen=b;
     vMostrar();v.classList.add('abierto');document.body.style.overflow='hidden';v.querySelector('.visor-cerrar').focus()}));
